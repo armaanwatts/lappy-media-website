@@ -3,3 +3,4 @@
  .page-loader{background:transparent!important}.page-loader.is-finished{visibility:hidden}
  .brand-logo{display:block;width:94px;height:31px;object-fit:cover;object-position:center;background:#fff}.footer-logo{width:86px;height:28px}.loader-icon{width:76px;height:76px;object-fit:contain;filter:invert(1);mix-blend-mode:screen}.loader-mark{display:none}
  .loader-icon{width:130px;height:130px;object-fit:contain;filter:invert(1);mix-blend-mode:lighten}
+ .loader-icon{width:150px;height:150px;object-fit:contain;filter:none;mix-blend-mode:normal}
