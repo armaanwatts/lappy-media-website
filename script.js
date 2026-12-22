@@ -1,5 +1,8 @@
 document.body.classList.add('loader-active');
-window.setTimeout(() => document.body.classList.remove('loader-active'), 1550);
+window.setTimeout(() => {
+  document.body.classList.remove('loader-active');
+  document.querySelector('.page-loader')?.classList.add('is-finished');
+}, 1800);
 
 const revealItems = document.querySelectorAll('.service-card, .work-card, .process-step, .about-card');
 
