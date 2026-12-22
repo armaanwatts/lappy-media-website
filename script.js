@@ -1,3 +1,6 @@
+document.body.classList.add('loader-active');
+window.setTimeout(() => document.body.classList.remove('loader-active'), 1550);
+
 const revealItems = document.querySelectorAll('.service-card, .work-card, .process-step, .about-card');
 
 const observer = new IntersectionObserver((entries) => {
