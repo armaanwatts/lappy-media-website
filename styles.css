@@ -1540,6 +1540,7 @@ em { font-style: normal; }
 .field { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
 .field label { color: #33475E; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.02em; }
 .field-hint { margin-left: 5px; color: #7C8A9C; font-size: .64rem; font-weight: 400; }
+.footer-col a small { display: block; margin-top: 3px; color: var(--muted); font-size: .62rem; font-weight: 400; }
 .field input,
 .field select,
 .field textarea {
