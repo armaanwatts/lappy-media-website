@@ -1,49 +1,940 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#078bcB"><meta name="description" content="Lappy Media builds brands, websites, apps and growth systems that move businesses forward.">
-<title>Lappy Media — Build. Grow. Scale.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--blue:#078bcb;--cyan:#12b9f2;--lime:#c9ff45;--ink:#111318;--muted:#68727d;--cloud:#f2f5f7;--white:#fff;--line:#e4e9ed;--max:1200px;--ease:cubic-bezier(.2,.75,.25,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#fff}a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid #111;outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:11px;font:700 20px 'Space Grotesk';letter-spacing:-1px}.brand-mark{width:34px;height:34px;border:2px solid currentColor;border-radius:11px;display:grid;place-items:center;font-size:18px;transform:rotate(-7deg)}.brand small{display:block;font:600 9px 'DM Sans';letter-spacing:5px;margin-top:-2px}.navlinks{display:flex;gap:34px;align-items:center;font-size:13px;color:#e8f7ff}.navlinks a{opacity:.88}.navlinks a:hover{opacity:1}.nav-cta,.btn{border:0;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 20px;border-radius:999px;background:var(--lime);color:#10140b;font-weight:700;font-size:13px;transition:transform .25s var(--ease),background .25s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#d8ff77}.menu{display:none;background:transparent;border:0;color:white;font-size:25px}.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0875b3 0%,#078bcb 45%,#12b9f2 100%);border-radius:0 0 34px 34px;color:white;min-height:690px}.hero:before{content:'';position:absolute;inset:auto -5% -170px;height:390px;background:radial-gradient(ellipse at 20% 30%,rgba(255,255,255,.85),transparent 18%),radial-gradient(ellipse at 72% 20%,rgba(255,255,255,.75),transparent 22%),linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.02));filter:blur(14px);opacity:.8}.hero:after{content:'';position:absolute;inset:auto -5% -240px;height:360px;background:linear-gradient(180deg,transparent,#eafaff 90%);opacity:.24}.hero-inner{position:relative;z-index:1}.hero-copy{text-align:center;max-width:850px;margin:64px auto 0}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;opacity:.78}.hero h1{font:600 clamp(48px,7vw,86px)/.99 'Space Grotesk';letter-spacing:-5px;margin:22px 0 18px}.hero h1 span{display:block;color:#c9edff}.hero-copy p{max-width:580px;margin:0 auto;color:#d8f1ff;font-size:16px;line-height:1.7}.actions{display:flex;gap:12px;justify-content:center;margin-top:28px}.btn-dark{background:#082d48;color:white}.btn-dark:hover{background:#0d3e60}.hero-stage{position:relative;height:290px;margin:50px auto 0;max-width:1000px}.orb{position:absolute;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#b9efff,#0d82bf 60%,#07527f);left:50%;top:12px;transform:translateX(-50%);box-shadow:0 30px 80px #075a8b70}.orbit{position:absolute;left:50%;top:42px;transform:translateX(-50%);width:650px;height:220px;border:1px solid #ffffff55;border-radius:50%;rotate:-8deg}.float-card{position:absolute;z-index:2;background:#fff;color:var(--ink);border:1px solid #e4edf2;border-radius:15px;padding:14px 16px;box-shadow:0 18px 45px #004d7a35;width:178px}.float-card strong{display:block;font:600 12px 'Space Grotesk';margin:9px 0 4px}.float-card small{color:#6c7780;font-size:10px}.float-card .mini{font-size:23px;color:var(--blue);font-weight:700}.fc1{left:5%;top:52px;rotate:-8deg}.fc2{right:5%;top:20px;rotate:7deg}.fc3{left:24%;bottom:10px;rotate:5deg}.fc4{right:23%;bottom:0;rotate:-5deg}.hero-note{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);font-size:11px;color:#d8f5ff;white-space:nowrap;letter-spacing:.5px}
-.trust{padding:34px 0 54px;border-bottom:1px solid var(--line)}.trust p{text-align:center;color:#8b949c;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 25px}.logos{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#a5adb4}.logos span{font:700 17px 'Space Grotesk';letter-spacing:-.5px;opacity:.8}.section{padding:112px 0}.section-head{max-width:680px;margin-bottom:48px}.kicker{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:15px}.section h2{font:600 clamp(36px,5vw,58px)/1.04 'Space Grotesk';letter-spacing:-2.8px;margin:0 0 18px}.section-head p,.about-copy p{color:var(--muted);line-height:1.75;font-size:15px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-art{position:relative;min-height:430px;border-radius:26px;background:linear-gradient(145deg,#087db8,#15b7ee);overflow:hidden;padding:34px;color:white}.about-art:before,.about-art:after{content:'';position:absolute;border:1px solid #ffffff55;border-radius:50%;width:440px;height:440px;right:-120px;top:60px}.about-art:after{width:310px;height:310px;right:-55px;top:125px}.art-word{font:700 clamp(56px,8vw,100px)/.85 'Space Grotesk';letter-spacing:-8px;position:absolute;left:28px;bottom:28px}.stat-chip{position:absolute;z-index:1;background:white;color:var(--ink);border-radius:14px;padding:16px 19px;box-shadow:0 15px 35px #004e762e}.stat-chip b{display:block;font:600 29px 'Space Grotesk'}.stat-chip small{font-size:10px;color:#73808a}.chip-a{top:42px;left:38px}.chip-b{right:28px;bottom:40px}.about-copy h2{font:600 clamp(38px,5vw,57px)/1.05 'Space Grotesk';letter-spacing:-2.8px;margin:0 0 20px}.about-copy h2 em{font-style:normal;color:var(--blue)}.inline-link{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:13px;border-bottom:1px solid var(--ink);padding:12px 0;margin-top:12px}.inline-link span{color:var(--blue);font-size:19px}
-.services{background:var(--cloud)}.services-top{display:flex;justify-content:space-between;align-items:end;gap:30px}.services-top .section-head{margin-bottom:40px}.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.service{display:flex;align-items:flex-start;gap:20px;background:#fff;border:1px solid #e7ecef;border-radius:18px;padding:24px 25px;min-height:145px;transition:transform .25s var(--ease),border-color .25s}.service:hover{transform:translateY(-4px);border-color:#9bdcf5}.service-icon{flex:0 0 48px;height:48px;border-radius:13px;background:#e7f7fd;color:var(--blue);display:grid;place-items:center;font-size:22px;font-weight:700}.service h3{font:600 18px 'Space Grotesk';margin:2px 0 8px}.service p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}.service .arrow{margin-left:auto;color:#a4adb4;font-size:20px}.service:nth-child(5),.service:nth-child(6){background:var(--ink);color:white}.service:nth-child(5) p,.service:nth-child(6) p{color:#aeb9c2}.service:nth-child(5) .service-icon,.service:nth-child(6) .service-icon{background:#29323a;color:var(--lime)}
-.work-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.work-card{border-radius:22px;overflow:hidden;min-height:340px;position:relative;padding:28px;background:#e9f7fc}.work-card:nth-child(2){background:#e9f2d5}.work-card:nth-child(3){background:#e8ebf0;min-height:230px}.work-card:nth-child(4){background:#0e2638;color:white;min-height:230px}.work-card h3{font:600 28px 'Space Grotesk';letter-spacing:-1px;max-width:280px;margin:0}.work-card p{font-size:12px;color:#687681;max-width:270px;line-height:1.6}.work-visual{position:absolute;right:22px;bottom:20px;width:55%;height:58%;border-radius:15px;background:linear-gradient(135deg,#0a8dc7,#83dcf5);box-shadow:0 15px 40px #116e8b24;display:grid;place-items:center;overflow:hidden}.work-visual:before{content:'';width:70%;height:80%;border-radius:14px;background:#fff;box-shadow:0 10px 20px #004f6a33;transform:rotate(-7deg)}.work-visual:after{content:'L';position:absolute;font:700 100px 'Space Grotesk';color:var(--blue)}.work-card:nth-child(2) .work-visual{background:linear-gradient(145deg,#c9ff45,#7abf4c)}.work-card:nth-child(2) .work-visual:after{content:'↗';color:#101318}.work-card:nth-child(3) .work-visual{height:45%;width:46%;background:#111318}.work-card:nth-child(3) .work-visual:after{content:'UX';font-size:60px;color:white}.work-card:nth-child(4) .work-visual{background:linear-gradient(135deg,#0b9bcb,#132d53)}.work-card:nth-child(4) .work-visual:after{content:'AI';font-size:65px;color:white}
-.process{background:#0e2638;color:white}.process .kicker{color:var(--lime)}.process .section-head p{color:#a9bac6}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff30}.step{padding:26px 24px 0 0;border-right:1px solid #ffffff30;margin-right:24px}.step:last-child{border:0;margin:0}.step small{color:var(--lime);font-size:11px;letter-spacing:1px}.step h3{font:600 20px 'Space Grotesk';margin:25px 0 10px}.step p{color:#a9bac6;font-size:13px;line-height:1.7;margin:0}.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.why{border-top:2px solid var(--ink);padding-top:20px}.why .symbol{font-size:25px;color:var(--blue)}.why h3{font:600 20px 'Space Grotesk';margin:20px 0 8px}.why p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
-.contact{padding:0 0 90px}.contact-panel{background:var(--lime);border-radius:26px;padding:65px 7%;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact-panel h2{font:600 clamp(38px,5vw,60px)/1 'Space Grotesk';letter-spacing:-3px;max-width:620px;margin:0}.contact-panel p{font-size:14px;max-width:440px;line-height:1.65;color:#39452a}.contact-panel .btn{background:var(--ink);color:white;white-space:nowrap}.footer{background:#f0f2f2;padding-top:70px;overflow:hidden}.footer-top{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:34px;padding-bottom:55px}.footer-brand p{max-width:250px;color:#68727a;font-size:13px;line-height:1.7}.socials{display:flex;gap:12px;margin-top:25px}.socials a{width:32px;height:32px;border:1px solid #cbd1d5;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}.foot-col h4{font:700 12px 'Space Grotesk';margin:5px 0 20px}.foot-col a{display:block;color:#68727a;font-size:12px;margin:0 0 14px}.foot-col a:hover{color:var(--blue)}.copyright{text-align:center;padding:22px 0;border-top:1px solid #dce1e3;color:#778189;font-size:11px}.landscape{height:300px;position:relative;overflow:hidden;background:linear-gradient(#9ce0f4 0%,#c5effa 52%,#8fcf70 52%,#3d9a54 100%)}.landscape:before{content:'';position:absolute;width:130%;height:230px;left:-15%;top:90px;background:#5ebc66;border-radius:50% 50% 0 0/45% 45% 0 0;transform:rotate(-4deg)}.landscape:after{content:'';position:absolute;width:120%;height:210px;left:-10%;top:165px;background:linear-gradient(135deg,#277f49,#61b64c);border-radius:50% 50% 0 0/40% 40% 0 0;transform:rotate(4deg)}.landscape-word{position:absolute;z-index:1;top:10px;left:50%;transform:translateX(-50%);font:700 clamp(100px,20vw,250px)/1 'Space Grotesk';letter-spacing:-14px;color:white;white-space:nowrap;opacity:.95}.landscape-tag{position:absolute;z-index:2;bottom:22px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:4px;color:white;font-weight:700;white-space:nowrap}
-@media(max-width:850px){.navlinks{display:none}.menu{display:block}.hero{min-height:660px}.hero-copy{margin-top:48px}.hero h1{letter-spacing:-3px}.hero-stage{margin-top:55px}.fc1{left:0}.fc2{right:0}.fc3{left:13%}.fc4{right:12%}.about-grid{gap:35px}.footer-top{grid-template-columns:1.5fr 1fr 1fr;row-gap:35px}.footer-brand{grid-row:span 2}.steps{grid-template-columns:repeat(2,1fr);row-gap:30px}.step:nth-child(2){border:0}.why-grid{gap:20px}}
-@media(max-width:600px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:70px}.hero{border-radius:0 0 24px 24px;min-height:620px}.hero-copy{margin-top:48px}.hero h1{font-size:49px;letter-spacing:-2.8px}.hero-copy p{font-size:14px}.actions{flex-wrap:wrap}.hero-stage{height:260px;margin-top:40px}.orb{width:210px;height:210px;top:30px}.orbit{width:340px;height:170px;top:50px}.float-card{width:135px;padding:10px;border-radius:11px}.float-card strong{font-size:10px}.float-card small{font-size:9px}.float-card .mini{font-size:19px}.fc1{left:-5px;top:25px}.fc2{right:-5px;top:0}.fc3{left:2%;bottom:15px}.fc4{right:1%;bottom:4px}.hero-note{font-size:9px}.trust{padding:28px 0 38px}.logos{justify-content:center;gap:20px}.logos span{font-size:14px}.section{padding:76px 0}.section h2,.about-copy h2{letter-spacing:-1.8px}.about-grid{grid-template-columns:1fr;gap:35px}.about-art{min-height:300px}.art-word{letter-spacing:-5px}.services-top{display:block}.service-grid{grid-template-columns:1fr;gap:10px}.service{min-height:125px;padding:20px}.service h3{font-size:16px}.work-grid{grid-template-columns:1fr}.work-card{min-height:290px}.work-card:nth-child(3),.work-card:nth-child(4){min-height:220px}.steps{grid-template-columns:1fr 1fr;gap:22px}.step{margin:0;padding:18px 12px 0 0}.step h3{font-size:17px;margin-top:17px}.why-grid{grid-template-columns:1fr;gap:28px}.contact{padding-bottom:55px}.contact-panel{display:block;padding:38px 26px}.contact-panel h2{font-size:42px;letter-spacing:-2px}.contact-panel p{margin:18px 0 24px}.footer{padding-top:48px}.footer-top{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-brand{grid-column:1/-1;grid-row:auto}.landscape{height:210px}.landscape-word{top:28px;letter-spacing:-7px}.landscape-tag{bottom:13px;font-size:8px;letter-spacing:3px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lappy Media — Digital that moves the numbers</title>
+  <meta name="description" content="Lappy Media is an end-to-end digital growth studio. Websites, apps, Meta & Google Ads, CRO, copy, content, video and social — built to work as one system.">
+  <meta name="theme-color" content="#0B4BF2">
+  <meta property="og:title" content="Lappy Media — Digital that moves the numbers">
+  <meta property="og:description" content="Build. Grow. Scale. One senior team for strategy, websites, apps, ads, copy and content.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lappy Media">
+  <meta property="og:image" content="assets/hero-sky.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lappy Media — Digital that moves the numbers">
+  <meta name="twitter:description" content="Build. Grow. Scale. One senior team for strategy, websites, apps, ads, copy and content.">
+  <meta name="twitter:image" content="assets/hero-sky.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BricolageGrotesque-normal-200-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<header class="hero" id="home"><div class="wrap hero-inner"><nav class="nav" aria-label="Main navigation"><a class="brand" href="#home" aria-label="Lappy Media home"><span class="brand-mark">L</span><span>LAPPY<small>MEDIA</small></span></a><div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a></div><a class="nav-cta" href="#contact">Let’s talk <span>↗</span></a><button class="menu" aria-label="Menu" onclick="document.querySelector('.navlinks').classList.toggle('mobile-open')">☰</button></nav>
-<div class="hero-copy"><div class="eyebrow">Your next chapter starts here</div><h1>Build your brand.<span>Grow your business.</span></h1><p>We turn ambitious ideas into digital experiences that attract attention, earn trust and move your business forward.</p><div class="actions"><a class="btn" href="#contact">Let’s build together <span>↗</span></a><a class="btn btn-dark" href="#services">Explore our services</a></div></div>
-<div class="hero-stage" aria-label="A visual of connected digital services"><div class="orb"></div><div class="orbit"></div><div class="float-card fc1"><div class="mini">↗ 3.8×</div><strong>Growth that compounds</strong><small>Strategy · Performance</small></div><div class="float-card fc2"><div class="mini">✳</div><strong>Made to stand out</strong><small>Brand · Creative</small></div><div class="float-card fc3"><div class="mini">⌘</div><strong>Digital experiences</strong><small>Websites · Apps</small></div><div class="float-card fc4"><div class="mini">◎</div><strong>Reach the right people</strong><small>Content · Campaigns</small></div><div class="hero-note">ONE CREATIVE PARTNER. EVERY DIGITAL ADVANTAGE.</div></div></div></header>
-<section class="trust"><div class="wrap"><p>Creative thinking meets measurable growth</p><div class="logos"><span>BRAND STRATEGY</span><span>✳ DIGITAL</span><span>GROWTH LAB</span><span>✦ CREATIVE</span><span>PERFORMANCE</span></div></div></section>
-<main><section class="section" id="about"><div class="wrap about-grid"><div class="about-art"><div class="stat-chip chip-a"><b>360°</b><small>Digital thinking</small></div><div class="stat-chip chip-b"><b>One team.</b><small>From first idea to next milestone.</small></div><div class="art-word">MAKE<br>IT<br>MATTER.</div></div><div class="about-copy"><div class="kicker">A little about us</div><h2>Good ideas deserve <em>great execution.</em></h2><p>Lappy Media is a creative digital agency built to help businesses show up with confidence and grow with purpose. We bring design, technology and marketing together under one roof — so every part of your digital presence works toward the same goal.</p><p>From your first website to your next growth campaign, we make the complex feel clear and the ambitious feel achievable.</p><a class="inline-link" href="#contact">Get to know our approach <span>↗</span></a></div></div></section>
-<section class="section services" id="services"><div class="wrap"><div class="services-top"><div class="section-head"><div class="kicker">What we do</div><h2>Everything your brand needs to move forward.</h2><p>One connected team for the experiences, systems and campaigns that take your business further.</p></div><a class="inline-link" href="#contact">Discuss your project <span>↗</span></a></div><div class="service-grid">
-<article class="service"><div class="service-icon">⌘</div><div><h3>Website Development</h3><p>Fast, responsive websites built to turn visitors into customers.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">✳</div><div><h3>UI & UX Design</h3><p>Intuitive, thoughtful interfaces that make every interaction count.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">▣</div><div><h3>Android & iOS App Development</h3><p>Useful mobile experiences designed around the people who use them.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">⚙</div><div><h3>Custom Software Development</h3><p>Purpose-built software that simplifies work and supports your next stage.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">AI</div><div><h3>AI & Automation</h3><p>Smarter workflows that reduce repetitive work and unlock more time.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">↗</div><div><h3>Meta Ads & Google Ads</h3><p>Campaign strategy and creative built around meaningful outcomes.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">⌁</div><div><h3>Lead Generation</h3><p>Reach relevant prospects and build a healthier pipeline.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">◎</div><div><h3>Conversion-Focused Landing Pages</h3><p>Clear messaging and focused journeys that help visitors take action.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">✎</div><div><h3>Copywriting</h3><p>Persuasive, human copy that gives your brand a clear voice.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">▶</div><div><h3>Video Editing</h3><p>Sharp, story-led edits made to hold attention across platforms.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">▤</div><div><h3>Content Writing</h3><p>Useful content that informs your audience and builds credibility.</p></div><span class="arrow">↗</span></article>
-<article class="service"><div class="service-icon">♧</div><div><h3>Social Media Management</h3><p>Consistent content and community care that keep your brand moving.</p></div><span class="arrow">↗</span></article>
-</div></div></section>
-<section class="section" id="work"><div class="wrap"><div class="section-head"><div class="kicker">Selected capabilities</div><h2>Built around what your business can become.</h2><p>Every project starts with a real challenge. We bring the right mix of creative and technical thinking to solve it.</p></div><div class="work-grid"><article class="work-card"><h3>Digital experiences people remember.</h3><p>Brand-led websites and interfaces that make your value easy to understand.</p><div class="work-visual"></div></article><article class="work-card"><h3>Marketing with a clear direction.</h3><p>Campaigns that connect the right message with the right audience.</p><div class="work-visual"></div></article><article class="work-card"><h3>Systems that work smarter.</h3><p>Custom tools and automation for better everyday operations.</p><div class="work-visual"></div></article><article class="work-card"><h3>Content with a point of view.</h3><p>Creative that earns attention and gives people a reason to remember you.</p><div class="work-visual"></div></article></div></div></section>
-<section class="section process"><div class="wrap"><div class="section-head"><div class="kicker">How we make it happen</div><h2>Clear thinking. Good work. Real momentum.</h2><p>A collaborative process that keeps the goal in focus from the first conversation to launch and beyond.</p></div><div class="steps"><article class="step"><small>DISCOVER</small><h3>Understand the goal</h3><p>We learn about your business, audience and what success should look like.</p></article><article class="step"><small>DEFINE</small><h3>Shape the strategy</h3><p>We find the clearest direction, priorities and plan for the work ahead.</p></article><article class="step"><small>CREATE</small><h3>Make it real</h3><p>Our team designs, builds and refines with care at every stage.</p></article><article class="step"><small>GROW</small><h3>Keep moving forward</h3><p>We learn from the results and identify the next opportunity to improve.</p></article></div></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="kicker">Why Lappy Media</div><h2>A partner invested in your progress.</h2></div><div class="why-grid"><article class="why"><div class="symbol">✳</div><h3>Creative meets practical</h3><p>Ideas are only powerful when they work in the real world. We balance fresh thinking with purposeful execution.</p></article><article class="why"><div class="symbol">↗</div><h3>One connected team</h3><p>Design, development and marketing work together, keeping your brand consistent at every touchpoint.</p></article><article class="why"><div class="symbol">◎</div><h3>Focused on the outcome</h3><p>We start with your goals, communicate clearly and keep the work moving in the right direction.</p></article></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="contact-panel"><div><h2>Ready to make your next move?</h2><p>Tell us what you’re building. We’ll help you find the right digital direction and make a plan to bring it to life.</p></div><a class="btn" href="mailto:hello@lappymedia.com?subject=Let%E2%80%99s%20talk%20about%20a%20project">Start a conversation ↗</a></div></div></section></main>
-<footer class="footer"><div class="wrap footer-top"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">L</span><span>LAPPY<small>MEDIA</small></span></a><p>Built for businesses ready to make their mark. We bring creative, technology and growth together.</p><div class="socials"><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="YouTube">▶</a></div></div><div class="foot-col"><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a></div><div class="foot-col"><h4>Services</h4><a href="#services">Web & app development</a><a href="#services">UI & UX design</a><a href="#services">AI & automation</a><a href="#services">Digital marketing</a></div><div class="foot-col"><h4>Growth</h4><a href="#services">Lead generation</a><a href="#services">Paid advertising</a><a href="#services">Content & copy</a><a href="#services">Social media</a></div><div class="foot-col"><h4>Say hello</h4><a href="mailto:hello@lappymedia.com">hello@lappymedia.com</a><a href="#contact">Start a project</a><a href="#home">Back to top ↑</a></div></div><div class="copyright">© 2026 Lappy Media. Built to move your business forward.</div><div class="landscape"><div class="landscape-word">LAPPY</div><div class="landscape-tag">BUILD · GROW · SCALE</div></div></footer>
-<script>
-const menu=document.querySelector('.menu');menu.addEventListener('click',()=>{const links=document.querySelector('.navlinks');const open=links.classList.toggle('mobile-open');links.style.display=open?'flex':'';links.style.position=open?'absolute':'';links.style.top=open?'65px':'';links.style.left=open?'18px':'';links.style.right=open?'18px':'';links.style.padding=open?'20px':'';links.style.background=open?'#075f91':'';links.style.borderRadius=open?'14px':'';links.style.flexDirection=open?'column':'';links.style.zIndex=open?'10':'';});
-</script></body></html>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.7 5.2 4.8 9.3 10 10-5.2.7-9.3 4.8-10 10-.7-5.2-4.8-9.3-10-10 5.2-.7 9.3-4.8 10-10z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.1 6.5L12 17.4 6.2 20.5l1.1-6.5L2.5 9.4l6.6-.9L12 2.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><path d="M8.2 13.3 6.5 15l1.7 1.7M15.8 13.3l1.7 1.7-1.7 1.7M13.2 12.8l-2.4 5.4"/></symbol>
+    <symbol id="i-uiux" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 5h4M11 18.5h2"/><circle cx="17.4" cy="6.2" r="2.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-software" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 17.5h7M17.5 14v7"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2.5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M8.5 3v4M15.5 3v4M8.5 17v4M15.5 17v4M3 8.5h4M3 15.5h4M17 8.5h4M17 15.5h4"/><path d="m9.8 12 1.5 1.5 2.9-3.1"/></symbol>
+    <symbol id="i-ads" viewBox="0 0 24 24"><path d="M3 11v2a2 2 0 0 0 2 2h2l7 4V5l-7 4H5a2 2 0 0 0-2 2z"/><path d="M17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></symbol>
+    <symbol id="i-cro" viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8L3 4z"/><path d="M16 16h5M18.5 13.5v5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 0 1 4 4L8 20l-5 1 1-5L17 3z"/><path d="m15 5 4 4M4 16l4 4"/></symbol>
+    <symbol id="i-content" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9z"/></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.9-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="13" width="4" height="7" rx="2"/><rect x="18" y="13" width="4" height="7" rx="2"/><path d="M20 20a4 4 0 0 1-4 3h-2"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h8v8"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.6 10.2V17M7.6 7.2v.1M11.6 17v-6.8M11.6 13.2a2.5 2.5 0 0 1 5 0V17"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l7.2 9.3L4.5 20H7l5.3-5.2L16.2 20H20l-7.5-9.7L18.8 4h-2.4l-4.8 4.8L8.1 4H4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="m10 9 5 3-5 3V9z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Lappy Media — home">
+        <img src="assets/logo-black.png" alt="Lappy Media" width="1462" height="474">
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#why">Why Lappy</a>
+        <a href="#approach">Approach</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-dark btn-sm header-cta" href="#contact">Start a project <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <img src="assets/logo-black.png" alt="Lappy Media" width="1462" height="474">
+      <button class="drawer-close" type="button" aria-label="Close menu"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile">
+      <a href="#services"><span>01</span>Services</a>
+      <a href="#why"><span>02</span>Why Lappy</a>
+      <a href="#approach"><span>03</span>Approach</a>
+      <a href="#process"><span>04</span>Process</a>
+      <a href="#faq"><span>05</span>FAQ</a>
+      <a href="#contact"><span>06</span>Start a project</a>
+    </nav>
+    <div class="drawer-foot">
+      <p>Build. Grow. Scale.</p>
+      <a href="mailto:hello@lappymedia.com">hello@lappymedia.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-spotlight" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span class="pulse-dot"></span> Full-stack digital growth studio</p>
+          <h1 id="hero-title">Digital that doesn’t just look good. It <em>moves the numbers.</em></h1>
+          <p class="hero-lede">Lappy Media is the end-to-end digital team behind your next stage of growth — strategy, websites, apps, ads, copy and content working as one system, not ten disconnected deliverables.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-lime btn-lg" href="#contact">Start a project <span class="btn-icon"><svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span></a>
+            <a class="btn btn-glass btn-lg" href="#services">Explore services <svg class="icon icon-sm"><use href="#i-arrow-down"/></svg></a>
+          </div>
+          <ul class="hero-proof" aria-label="The Lappy team in three facts">
+            <li><strong>11</strong><span>disciplines</span></li>
+            <li><strong>1</strong><span>accountable team</span></li>
+            <li><strong>0</strong><span>hand-offs</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-stage" role="img" aria-label="Illustrative growth dashboard with a revenue chart, a 3.4 times return on ad spend card, a new lead notification and a mobile campaign preview.">
+          <div class="stage-glow" aria-hidden="true"></div>
+
+          <article class="dash-card" aria-hidden="true">
+            <div class="dash-top">
+              <span class="dash-dots"><i></i><i></i><i></i></span>
+              <span class="dash-url">app.lappy.media / growth</span>
+              <span class="dash-live"><i></i>Live</span>
+            </div>
+            <div class="dash-head">
+              <div>
+                <span class="dash-kicker">Good morning, founder.</span>
+                <strong>Growth overview</strong>
+              </div>
+              <span class="dash-avatar">LM</span>
+            </div>
+            <div class="dash-metrics">
+              <div>
+                <span>Pipeline influenced</span>
+                <strong>$128.4k</strong>
+                <em><svg class="icon icon-xs"><use href="#i-arrow-up"/></svg> 24.6%</em>
+              </div>
+              <div>
+                <span>Blended ROAS</span>
+                <strong>3.42×</strong>
+                <em><svg class="icon icon-xs"><use href="#i-arrow-up"/></svg> 0.8×</em>
+              </div>
+            </div>
+            <div class="dash-chart">
+              <div class="dash-chart-head">
+                <span>Revenue</span>
+                <span class="dash-legend"><i></i>This period</span>
+              </div>
+              <svg viewBox="0 0 360 130" role="presentation" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#2D7CFF" stop-opacity=".34"/>
+                    <stop offset="1" stop-color="#2D7CFF" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="#DDE7F5" stroke-width="1">
+                  <path d="M0 22H360M0 56H360M0 90H360"/>
+                </g>
+                <path d="M0 110 C24 108 42 94 66 97 C92 100 108 76 136 80 C162 84 178 55 206 60 C232 65 252 38 280 43 C306 48 328 18 360 22 L360 130 L0 130 Z" fill="url(#chartFill)"/>
+                <path d="M0 110 C24 108 42 94 66 97 C92 100 108 76 136 80 C162 84 178 55 206 60 C232 65 252 38 280 43 C306 48 328 18 360 22" fill="none" stroke="#155BFF" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="280" cy="43" r="5.5" fill="#fff" stroke="#155BFF" stroke-width="3"/>
+              </svg>
+              <div class="dash-months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+            </div>
+            <div class="dash-foot">
+              <span class="dash-chip dash-chip-blue">Meta Ads</span>
+              <span class="dash-chip">Google Ads</span>
+              <span class="dash-chip">CRO</span>
+              <span class="dash-chip">Content</span>
+            </div>
+          </article>
+
+          <article class="float-card float-roas" aria-hidden="true">
+            <span class="float-ic float-ic-lime"><svg class="icon icon-sm"><use href="#i-trend"/></svg></span>
+            <div>
+              <span class="float-label">Blended ROAS</span>
+              <strong>3.4×</strong>
+            </div>
+            <svg class="spark" viewBox="0 0 72 34" preserveAspectRatio="none">
+              <path d="M2 28 C12 27 16 22 24 23 C32 24 35 15 44 16 C52 17 57 7 70 5" fill="none" stroke="#155BFF" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </article>
+
+          <article class="float-card float-lead" aria-hidden="true">
+            <span class="lead-avatar">PS</span>
+            <div>
+              <strong>New lead</strong>
+              <span>Priya asked for a quote</span>
+            </div>
+            <span class="lead-time">Just now</span>
+          </article>
+
+          <article class="phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>9:41</span><span><i></i><i></i><i></i></span></div>
+              <div class="phone-hero">
+                <span class="phone-tag">NEW DROP · 02</span>
+                <strong>Made for<br>the <em>next</em> move.</strong>
+                <span class="phone-btn">Shop the edit <svg class="icon icon-xs"><use href="#i-arrow-up"/></svg></span>
+              </div>
+              <div class="phone-prod">
+                <div class="phone-prod-img"><span>01</span></div>
+                <div class="phone-prod-meta"><strong>Everyday carry</strong><span>$84.00</span></div>
+                <span class="phone-plus"><svg class="icon icon-xs"><use href="#i-plus"/></svg></span>
+              </div>
+              <div class="phone-progress"><i></i><i></i><i></i></div>
+            </div>
+          </article>
+
+          <article class="float-card float-speed" aria-hidden="true">
+            <span class="speed-ring"><b>98</b></span>
+            <div>
+              <span class="float-label">PageSpeed</span>
+              <strong>Built to fly</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#why" aria-label="Scroll to learn why Lappy"><span>Scroll</span><svg class="icon icon-sm"><use href="#i-arrow-down"/></svg></a>
+    </section>
+
+    <!-- ============ INDUSTRY MARQUEE ============ -->
+    <section class="marquee" aria-label="Industries we work with">
+      <div class="container marquee-inner">
+        <p class="marquee-label">Built for ambitious teams in</p>
+        <div class="marquee-window" aria-hidden="true">
+          <div class="marquee-track">
+            <span>D2C &amp; E-commerce</span><i aria-hidden="true">·</i>
+            <span>SaaS &amp; Tech</span><i aria-hidden="true">·</i>
+            <span>Real Estate</span><i aria-hidden="true">·</i>
+            <span>Education</span><i aria-hidden="true">·</i>
+            <span>Healthcare</span><i aria-hidden="true">·</i>
+            <span>Hospitality</span><i aria-hidden="true">·</i>
+            <span>Professional Services</span><i aria-hidden="true">·</i>
+            <span>D2C &amp; E-commerce</span><i aria-hidden="true">·</i>
+            <span>SaaS &amp; Tech</span><i aria-hidden="true">·</i>
+            <span>Real Estate</span><i aria-hidden="true">·</i>
+            <span>Education</span><i aria-hidden="true">·</i>
+            <span>Healthcare</span><i aria-hidden="true">·</i>
+            <span>Hospitality</span><i aria-hidden="true">·</i>
+            <span>Professional Services</span><i aria-hidden="true">·</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY LAPPY ============ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head split" data-reveal>
+          <div class="section-head-main">
+            <p class="eyebrow">Why Lappy</p>
+            <h2>Less agency theatre.<br>More <em>forward motion.</em></h2>
+          </div>
+          <div class="section-head-copy">
+            <p>You don’t need another supplier with a slide deck and a waiting list. You need a team that understands the whole picture — and can actually build it.</p>
+            <p>That’s the Lappy difference: senior thinking, hands-on craft and a bias for shipping, all pointed at the numbers that matter to your business.</p>
+          </div>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-main" data-reveal>
+            <div class="bento-main-top">
+              <span class="bento-label">The Lappy operating system</span>
+              <span class="bento-orb" aria-hidden="true"></span>
+            </div>
+            <div class="bento-words" aria-label="Build, Grow, Scale">
+              <span>Build.</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              <span>Grow.</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              <span>Scale.</span>
+            </div>
+            <div class="bento-main-bottom">
+              <p>One senior team across the entire journey — so your website, ads, content and product all pull in the same direction.</p>
+              <a class="text-link text-link-light" href="#approach">See how we work <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+            </div>
+            <div class="bento-arcs" aria-hidden="true"></div>
+          </article>
+
+          <article class="bento-card bento-stat bento-stat-light" data-reveal style="--delay:.08s">
+            <div class="bento-stat-head">
+              <span class="bento-label">Under one roof</span>
+              </div>
+            <strong class="bento-number">11</strong>
+            <div class="bento-stat-foot">
+              <h3>Services, one team</h3>
+              <p>From the first pixel to full-funnel performance.</p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-stat bento-stat-lime" data-reveal style="--delay:.16s">
+            <div class="bento-stat-head">
+              <span class="bento-label">Momentum, fast</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg>
+            </div>
+            <strong class="bento-number">4 <small>wks</small></strong>
+            <div class="bento-stat-foot">
+              <h3>To first launch</h3>
+              <p>A typical sprint from kickoff to live, tracked and learning.</p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-quote" data-reveal>
+            <p class="quote-text">We don’t sell you deliverables and disappear. We plug into your ambition, build the engine, and stay accountable to what it produces.</p>
+            <div class="quote-by">
+              <span class="quote-avatar">LM</span>
+              <div><strong>The Lappy team</strong><span>Your growth partners, not another vendor</span></div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-stat bento-stat-dark" data-reveal style="--delay:.08s">
+            <div class="bento-stat-head">
+              <span class="bento-label">On call</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg>
+            </div>
+            <strong class="bento-number">24<small>h</small></strong>
+            <div class="bento-stat-foot">
+              <h3>Response time</h3>
+              <p>Real people, clear updates, no account-manager maze.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">What we do</p>
+          <h2>Everything growth needs.<br><em>Nothing it doesn’t.</em></h2>
+          <p class="section-lede">Eleven disciplines, one joined-up team. Start with a single service or hand us the whole funnel — either way, everything is built to work together.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter services by growth stage" data-reveal>
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span>11</span></button>
+          <button class="filter" type="button" data-filter="build" aria-pressed="false">Build <span>5</span></button>
+          <button class="filter" type="button" data-filter="grow" aria-pressed="false">Grow <span>4</span></button>
+          <button class="filter" type="button" data-filter="scale" aria-pressed="false">Scale <span>2</span></button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid" aria-live="polite">
+          <!-- 01 -->
+          <button class="service-card service-feature service-web" type="button" data-service="web" data-pillar="build" aria-haspopup="dialog" data-reveal>
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-web"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Build</span><span class="service-num">01</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Website Development</span>
+              <span class="service-desc">Fast, search-ready websites that turn attention into action — and look exceptional doing it.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+            <span class="web-visual" aria-hidden="true">
+              <span class="mini-browser">
+                <span class="mini-bar"><i></i><i></i><i></i></span>
+                <span class="mini-hero"><b>Your next<br>best seller.</b><i>Shop now</i></span>
+                <span class="mini-row"><i></i><i></i><i></i></span>
+              </span>
+              <span class="mini-score"><b>98</b><small>Performance</small></span>
+            </span>
+          </button>
+
+          <!-- 02 -->
+          <button class="service-card service-feature service-ads" type="button" data-service="ads" data-pillar="grow" aria-haspopup="dialog" data-reveal style="--delay:.08s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-ads"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag pillar-tag-lime">Grow</span><span class="service-num">02</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Meta Ads &amp; Google Ads</span>
+              <span class="service-desc">Full-funnel campaigns built around profit, not vanity clicks. Creative, targeting and testing handled as one.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+            <span class="ads-visual" aria-hidden="true">
+              <span class="ads-platform ads-meta">Meta</span>
+              <span class="ads-platform ads-google">Google</span>
+              <span class="ads-bars"><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:84%"></i><i style="--h:96%"></i></span>
+              <span class="ads-roas"><small>Blended ROAS</small><b>3.42×</b></span>
+            </span>
+          </button>
+
+          <!-- 03 -->
+          <button class="service-card" type="button" data-service="uiux" data-pillar="build" aria-haspopup="dialog" data-reveal>
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-uiux"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Build</span><span class="service-num">03</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">UI &amp; UX Design Service</span>
+              <span class="service-desc">Interfaces people understand in seconds and enjoy using for years.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 04 -->
+          <button class="service-card service-lime" type="button" data-service="cro" data-pillar="grow" aria-haspopup="dialog" data-reveal style="--delay:.06s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-cro"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag pillar-tag-ink">Grow</span><span class="service-num">04</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Landing Page CRO Focused</span>
+              <span class="service-desc">Pages engineered to lift conversion without adding a single extra click of traffic.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 05 -->
+          <button class="service-card" type="button" data-service="app" data-pillar="build" aria-haspopup="dialog" data-reveal style="--delay:.12s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-app"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Build</span><span class="service-num">05</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Android &amp; iOS App Development</span>
+              <span class="service-desc">Native-feeling apps that keep customers close, not just acquired.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 06 -->
+          <button class="service-card" type="button" data-service="copy" data-pillar="grow" aria-haspopup="dialog" data-reveal>
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-copy"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Grow</span><span class="service-num">06</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Copywriting</span>
+              <span class="service-desc">Words that make the right buyer stop, feel understood and click.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 07 -->
+          <button class="service-card" type="button" data-service="software" data-pillar="build" aria-haspopup="dialog" data-reveal style="--delay:.06s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-software"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Build</span><span class="service-num">07</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Custom Software Development</span>
+              <span class="service-desc">Tools that fit your business like they were born inside it.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 08 -->
+          <button class="service-card" type="button" data-service="content" data-pillar="grow" aria-haspopup="dialog" data-reveal style="--delay:.12s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-content"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Grow</span><span class="service-num">08</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Content Writing</span>
+              <span class="service-desc">Content that earns trust, rankings and repeat visits — not just word counts.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 09 -->
+          <button class="service-card" type="button" data-service="ai" data-pillar="build" aria-haspopup="dialog" data-reveal>
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-ai"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag">Build</span><span class="service-num">09</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">AI &amp; Automation</span>
+              <span class="service-desc">Put repetitive work on autopilot and give your team its time back.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 10 -->
+          <button class="service-card" type="button" data-service="video" data-pillar="scale" aria-haspopup="dialog" data-reveal style="--delay:.06s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-video"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag pillar-tag-blue">Scale</span><span class="service-num">10</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Video Editing</span>
+              <span class="service-desc">Scroll-stopping edits for the platforms where your buyers already live.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+
+          <!-- 11 -->
+          <button class="service-card" type="button" data-service="social" data-pillar="scale" aria-haspopup="dialog" data-reveal style="--delay:.12s">
+            <span class="service-top">
+              <span class="service-icon"><svg class="icon"><use href="#i-social"/></svg></span>
+              <span class="service-meta"><span class="pillar-tag pillar-tag-blue">Scale</span><span class="service-num">11</span></span>
+            </span>
+            <span class="service-body">
+              <span class="service-title">Social Media Management</span>
+              <span class="service-desc">A consistent brand voice and calendar, without the agency theatre.</span>
+            </span>
+            <span class="service-more">Explore service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></span>
+          </button>
+        </div>
+
+        <p class="services-note" data-reveal>Not sure where to start? <a class="text-link" href="#contact">Tell us what’s stuck <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section class="section approach" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="approach-grid">
+          <div class="approach-copy" data-reveal>
+            <p class="eyebrow eyebrow-light">How we think</p>
+            <h2 id="approach-title">One system.<br><em>Three jobs.</em></h2>
+            <p class="approach-lede">Most businesses don’t have a marketing problem. They have a connection problem — a great product, a forgettable website, and ads pointing at the wrong page. We connect the dots.</p>
+
+            <div class="approach-tabs" role="tablist" aria-label="Build, Grow and Scale stages">
+              <button class="approach-tab is-active" type="button" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="true" data-stage="build">
+                <span class="tab-num">01</span>
+                <span class="tab-name">Build</span>
+                <span class="tab-sub">Make it unmissable</span>
+              </button>
+              <button class="approach-tab" type="button" role="tab" id="tab-grow" aria-controls="panel-grow" aria-selected="false" tabindex="-1" data-stage="grow">
+                <span class="tab-num">02</span>
+                <span class="tab-name">Grow</span>
+                <span class="tab-sub">Turn attention into pipeline</span>
+              </button>
+              <button class="approach-tab" type="button" role="tab" id="tab-scale" aria-controls="panel-scale" aria-selected="false" tabindex="-1" data-stage="scale">
+                <span class="tab-num">03</span>
+                <span class="tab-name">Scale</span>
+                <span class="tab-sub">Stay impossible to ignore</span>
+              </button>
+            </div>
+
+            <div class="approach-panels">
+              <div class="approach-panel is-active" id="panel-build" role="tabpanel" aria-labelledby="tab-build">
+                <h3>Make it impossible to ignore.</h3>
+                <p>We design and develop the digital home your brand deserves: fast, clear, conversion-ready and built to grow with you. Strategy and craft, no hand-off gaps.</p>
+                <ul class="chip-list">
+                  <li>Brand-led websites</li>
+                  <li>Product design &amp; apps</li>
+                  <li>Custom platforms &amp; automation</li>
+                </ul>
+              </div>
+              <div class="approach-panel" id="panel-grow" role="tabpanel" aria-labelledby="tab-grow" hidden>
+                <h3>Turn attention into pipeline.</h3>
+                <p>Paid media, landing pages, copy and content working as one demand engine — measured against the numbers that pay salaries, not the ones that look pretty in a deck.</p>
+                <ul class="chip-list">
+                  <li>Meta &amp; Google Ads</li>
+                  <li>CRO-focused landing pages</li>
+                  <li>Copy &amp; content that sells</li>
+                </ul>
+              </div>
+              <div class="approach-panel" id="panel-scale" role="tabpanel" aria-labelledby="tab-scale" hidden>
+                <h3>Show up everywhere. Stay remembered.</h3>
+                <p>A steady drumbeat of video, social and content that keeps your brand in the feed and at the top of mind — without adding headcount or losing your voice.</p>
+                <ul class="chip-list">
+                  <li>Video editing for every feed</li>
+                  <li>Social media management</li>
+                  <li>Always-on content engines</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="approach-visual" data-reveal style="--delay:.12s" aria-hidden="true">
+            <div class="orbit-stage" id="orbitStage" data-active="build">
+              <div class="orbit-glow"></div>
+              <div class="orbit-ring orbit-ring-1"></div>
+              <div class="orbit-ring orbit-ring-2"></div>
+              <div class="orbit-ring orbit-ring-3"></div>
+              <span class="orbit-label orbit-label-a">Strategy</span>
+              <span class="orbit-label orbit-label-b">Creative</span>
+              <span class="orbit-label orbit-label-c">Data</span>
+              <span class="orbit-label orbit-label-d">Media</span>
+              <div class="orbit-core">
+                <img src="assets/logo-white.png" alt="" width="1462" height="474">
+                <span>Growth OS</span>
+                <b><i></i>Running</b>
+              </div>
+              <div class="satellite sat-build">
+                <span class="sat-icon"><svg class="icon icon-sm"><use href="#i-web"/></svg></span>
+                <span><b>Build</b><small>Digital foundations</small></span>
+              </div>
+              <div class="satellite sat-grow">
+                <span class="sat-icon"><svg class="icon icon-sm"><use href="#i-ads"/></svg></span>
+                <span><b>Grow</b><small>Demand engine</small></span>
+              </div>
+              <div class="satellite sat-scale">
+                <span class="sat-icon"><svg class="icon icon-sm"><use href="#i-video"/></svg></span>
+                <span><b>Scale</b><small>Brand momentum</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="process-layout">
+          <div class="process-intro" data-reveal>
+            <p class="eyebrow">How we work</p>
+            <h2>From first call to first win — <em>in weeks, not quarters.</em></h2>
+            <p>Our process is built for momentum. Clear thinking, fast decisions and a team that ships — so you see real movement before the novelty wears off.</p>
+            <a class="btn btn-dark btn-lg" href="#contact">Start with a growth audit <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></a>
+            <div class="process-note">
+              <span class="process-note-mark"><svg class="icon icon-sm"><use href="#i-spark"/></svg></span>
+              <p>No 40-page decks. No mystery retainers. Just a clear plan and a team that delivers.</p>
+            </div>
+          </div>
+
+          <ol class="process-steps">
+            <li class="process-step" data-reveal>
+              <span class="step-num">01</span>
+              <div class="step-body">
+                <div class="step-head">
+                  <h3>Decode</h3>
+                  <span class="step-output">Growth audit + 90-day roadmap</span>
+                </div>
+                <p>We get under the hood: your offer, audience, funnel, analytics and ambitions. You get a clear read on what’s working, what’s leaking and where the fastest wins are.</p>
+              </div>
+            </li>
+            <li class="process-step" data-reveal style="--delay:.05s">
+              <span class="step-num">02</span>
+              <div class="step-body">
+                <div class="step-head">
+                  <h3>Design</h3>
+                  <span class="step-output">Creative direction + prototype</span>
+                </div>
+                <p>We turn the plan into something you can see: messaging, creative direction, page flows and campaign concepts. You approve the thinking before we build the thing.</p>
+              </div>
+            </li>
+            <li class="process-step" data-reveal style="--delay:.1s">
+              <span class="step-num">03</span>
+              <div class="step-body">
+                <div class="step-head">
+                  <h3>Deploy</h3>
+                  <span class="step-output">Launch-ready build + tracking</span>
+                </div>
+                <p>Design becomes a live, tracked, conversion-ready asset. We build, test, integrate and launch without unnecessary drama — and wire up the data before the first click.</p>
+              </div>
+            </li>
+            <li class="process-step" data-reveal style="--delay:.15s">
+              <span class="step-num">04</span>
+              <div class="step-body">
+                <div class="step-head">
+                  <h3>Compound</h3>
+                  <span class="step-output">Weekly experiments + clear reporting</span>
+                </div>
+                <p>We watch real behaviour, test what matters and double down on what works. Every cycle makes the system sharper — and your growth a little less accidental.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROMISES ============ -->
+    <section class="section promises" aria-labelledby="promises-title">
+      <div class="container">
+        <div class="section-head split" data-reveal>
+          <div class="section-head-main">
+            <p class="eyebrow">The Lappy promise</p>
+            <h2 id="promises-title">Four things you can <em>count on.</em></h2>
+          </div>
+          <div class="section-head-copy">
+            <p>Great work isn’t just what we make. It’s how we make you feel while we’re making it.</p>
+          </div>
+        </div>
+
+        <div class="promises-grid">
+          <article class="promise-card promise-light" data-reveal>
+            <div class="promise-top"><span class="promise-num">01</span><span class="promise-icon"><svg class="icon"><use href="#i-rocket"/></svg></span></div>
+            <h3>Creative Solutions</h3>
+            <p>Original thinking, not template thinking. Every solution is shaped around your offer, your audience and your ambition.</p>
+          </article>
+          <article class="promise-card promise-blue" data-reveal style="--delay:.06s">
+            <div class="promise-top"><span class="promise-num">02</span><span class="promise-icon"><svg class="icon"><use href="#i-bolt"/></svg></span></div>
+            <h3>On-Time Delivery</h3>
+            <p>Clear milestones, weekly momentum and launches that happen when we said they would. No black holes, no silence.</p>
+          </article>
+          <article class="promise-card promise-lime" data-reveal style="--delay:.12s">
+            <div class="promise-top"><span class="promise-num">03</span><span class="promise-icon"><svg class="icon"><use href="#i-headset"/></svg></span></div>
+            <h3>Dedicated Support</h3>
+            <p>A senior team that knows your business, answers fast and stays close long after the launch confetti settles.</p>
+          </article>
+          <article class="promise-card promise-dark" data-reveal style="--delay:.18s">
+            <div class="promise-top"><span class="promise-num">04</span><span class="promise-icon"><svg class="icon"><use href="#i-trend"/></svg></span></div>
+            <h3>Result-Driven Strategies</h3>
+            <p>Every decision is tied to a metric that matters: attention, conversions, revenue. We report on outcomes, not activity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro" data-reveal>
+            <p class="eyebrow">Questions, answered</p>
+            <h2>Good to know <em>before we start.</em></h2>
+            <p>Straight answers to the things founders usually ask on the first call. If yours isn’t here, ask us directly — we reply like humans.</p>
+            <a class="text-link" href="mailto:hello@lappymedia.com">hello@lappymedia.com <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></a>
+          </div>
+
+          <div class="faq-list" data-reveal style="--delay:.08s">
+            <details class="faq-item" open>
+              <summary>What kinds of businesses do you work with?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>Ambitious ones. Most of our partners are growing D2C brands, SaaS and tech companies, real estate developers, educators, clinics and service businesses. The common thread isn’t an industry — it’s a team that wants digital to do real work for the business.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Can I hire you for one service or the whole funnel?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>Both. Some clients start with a single high-leverage project — a website, a CRO sprint or a paid media rebuild. Others hand us the whole Build–Grow–Scale journey. We’ll recommend the smallest sensible starting point, not the biggest possible retainer.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>How fast can we launch?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>Most focused projects go live in about four weeks. Larger platforms, apps and multi-channel campaigns naturally take longer. After the first call you’ll get a clear timeline with milestones — and a team that respects them.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Do you work with existing in-house teams?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>Absolutely. We plug in where you need us most — strategy, creative, media, build or all of the above. Your team keeps ownership of the day-to-day; we bring specialist firepower and a joined-up plan.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>How do you report on performance?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>In plain language, against the numbers we agreed matter: cost per qualified lead, conversion rate, ROAS, pipeline and revenue. You’ll see live dashboards plus a short weekly read on what we learned, what we’re changing and what it means for you.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Who owns the website, code, ad accounts and creative?<span class="faq-icon"><svg class="icon icon-sm"><use href="#i-plus"/></svg></span></summary>
+              <div class="faq-answer"><p>You do. Everything is built in your accounts and handed over with documentation. No hostage assets, no lock-in, no “your website is our proprietary platform”. If we part ways, you keep the keys.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-panel" data-reveal>
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow-light">Let’s talk</p>
+            <h2>Let’s grow <em>together.</em></h2>
+            <p class="contact-lede">Tell us where you are and where you want to go. We’ll come back with a clear next step — not a sales pitch.</p>
+            <ul class="contact-points">
+              <li><span><svg class="icon icon-xs"><use href="#i-check"/></svg></span>Reply within one business day</li>
+              <li><span><svg class="icon icon-xs"><use href="#i-check"/></svg></span>No obligation, no jargon</li>
+              <li><span><svg class="icon icon-xs"><use href="#i-check"/></svg></span>Straight answers from a senior team</li>
+            </ul>
+            <div class="contact-direct">
+              <span class="contact-direct-label">Prefer email?</span>
+              <a href="mailto:hello@lappymedia.com">hello@lappymedia.com</a>
+            </div>
+            <div class="contact-sky" aria-hidden="true">
+              <span class="contact-sun"></span>
+              <span class="contact-cloud contact-cloud-1"></span>
+              <span class="contact-cloud contact-cloud-2"></span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Aarav Sharma" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="company">Company or brand</label>
+              <input id="company" name="company" type="text" autocomplete="organization" placeholder="What are you building?">
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="service">What do you need?</label>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="UI & UX Design">UI &amp; UX Design</option>
+                  <option value="Android & iOS App Development">Android &amp; iOS App Development</option>
+                  <option value="Custom Software Development">Custom Software Development</option>
+                  <option value="AI & Automation">AI &amp; Automation</option>
+                  <option value="Meta Ads & Google Ads">Meta Ads &amp; Google Ads</option>
+                  <option value="Landing Page CRO">Landing Page CRO</option>
+                  <option value="Copywriting">Copywriting</option>
+                  <option value="Content Writing">Content Writing</option>
+                  <option value="Video Editing">Video Editing</option>
+                  <option value="Social Media Management">Social Media Management</option>
+                  <option value="Not sure yet — help me choose">Not sure yet — help me choose</option>
+                </select>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="budget">Monthly budget</label>
+                <select id="budget" name="budget">
+                  <option value="">Select a range</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                  <option value="Under $1,000">Under $1,000</option>
+                  <option value="$1,000 – $3,000">$1,000 – $3,000</option>
+                  <option value="$3,000 – $7,500">$3,000 – $7,500</option>
+                  <option value="$7,500+">$7,500+</option>
+                  <option value="One-off project">One-off project</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Tell us about the project</label>
+              <textarea id="message" name="message" rows="4" placeholder="What are you building, and what’s getting in the way?" required></textarea>
+              <span class="field-error" aria-live="polite"></span>
+            </div>
+            <button class="btn btn-lime btn-lg btn-block" type="submit">Send project brief <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></button>
+            <p class="form-note">This opens your email app with the brief ready to send. Nothing is stored on this site.</p>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand brand-footer" href="#top" aria-label="Lappy Media — back to top">
+              <img src="assets/logo-black.png" alt="Lappy Media" width="1462" height="474" loading="lazy">
+            </a>
+            <p class="footer-tagline">Build. Grow. Scale.</p>
+            <p class="footer-blurb">We’re the digital team behind ambitious brands — turning big ideas into websites, campaigns and products that move the numbers.</p>
+            <div class="footer-socials" aria-label="Social channels">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Lappy Media on Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Lappy Media on LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+              <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Lappy Media on X"><svg class="icon"><use href="#i-x"/></svg></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Lappy Media on YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a>
+            </div>
+          </div>
+
+          <nav class="footer-col" aria-label="Services">
+            <h3>Services</h3>
+            <a href="#services">Website Development</a>
+            <a href="#services">Meta &amp; Google Ads</a>
+            <a href="#services">UI/UX Design</a>
+            <a href="#services">Landing Page CRO</a>
+            <a href="#services">Content &amp; Social</a>
+            <a href="#services">AI &amp; Automation</a>
+          </nav>
+
+          <nav class="footer-col" aria-label="Company">
+            <h3>Company</h3>
+            <a href="#why">Why Lappy</a>
+            <a href="#approach">Our approach</a>
+            <a href="#process">How we work</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Start a project</a>
+          </nav>
+
+          <nav class="footer-col" aria-label="Industries">
+            <h3>Industries</h3>
+            <a href="#contact">D2C &amp; E-commerce</a>
+            <a href="#contact">SaaS &amp; Tech</a>
+            <a href="#contact">Real Estate</a>
+            <a href="#contact">Education</a>
+            <a href="#contact">Healthcare</a>
+            <a href="#contact">Hospitality</a>
+          </nav>
+
+          <nav class="footer-col" aria-label="Connect">
+            <h3>Connect</h3>
+            <a href="mailto:hello@lappymedia.com">hello@lappymedia.com</a>
+            <a href="#contact">Book a discovery call</a>
+            <a href="#contact">Send a brief</a>
+            <div class="footer-note">
+              <span class="footer-note-dot"></span>
+              <span>Booking new partners</span>
+            </div>
+          </nav>
+        </div>
+
+        <div class="footer-meta">
+          <span>© <span id="year">2026</span> Lappy Media. All rights reserved.</span>
+          <span class="footer-meta-tag">Build <i></i> Grow <i></i> Scale</span>
+          <a class="deerflow-link" href="https://deerflow.tech" target="_blank" rel="noopener" title="Created By Deerflow">Created by Deerflow</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-scene">
+      <div class="footer-scene-shade" aria-hidden="true"></div>
+      <img class="footer-wordmark" src="assets/wordmark-white.png" alt="Lappy" width="1461" height="286" loading="lazy">
+      <svg class="footer-foreground" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="frontHill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2B6E3A"/>
+            <stop offset="1" stop-color="#0F3B24"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 92 C 190 54 355 74 545 102 C 760 134 960 104 1135 74 C 1265 52 1365 44 1440 62 L1440 170 L0 170 Z" fill="url(#frontHill)"/>
+      </svg>
+    </div>
+  </footer>
+
+  <!-- ============ SERVICE DIALOG ============ -->
+  <dialog class="service-dialog" id="serviceDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-panel">
+      <button class="dialog-close" type="button" aria-label="Close service details"><svg class="icon"><use href="#i-close"/></svg></button>
+      <p class="eyebrow" id="dialogPillar">Build</p>
+      <h3 id="dialogTitle">Website Development</h3>
+      <p class="dialog-tagline" id="dialogTagline">Your hardest-working salesperson.</p>
+      <div class="dialog-grid">
+        <div>
+          <h4>What you get</h4>
+          <ul class="dialog-list" id="dialogList"></ul>
+        </div>
+        <div class="dialog-fit">
+          <h4>A good fit if…</h4>
+          <p id="dialogFit"></p>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <a class="btn btn-dark" href="#contact" id="dialogCta">Discuss this service <svg class="icon icon-sm"><use href="#i-arrow-up"/></svg></a>
+        <button class="btn btn-ghost dialog-dismiss" type="button">Keep exploring</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
