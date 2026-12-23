@@ -98,7 +98,7 @@
   /* ---------- Service detail dialog ---------- */
   const serviceData = {
     web: {
-      pillar: 'Build',
+      pillar: 'Digital Systems',
       title: 'Website Development',
       tagline: 'Your hardest-working salesperson.',
       list: ['Conversion-first UX and messaging', 'Fast, responsive, SEO-ready build', 'Analytics and lead tracking wired in'],
@@ -106,7 +106,7 @@
       select: 'Website Development'
     },
     uiux: {
-      pillar: 'Build',
+      pillar: 'Digital Systems',
       title: 'UI & UX Design Service',
       tagline: 'Interfaces that feel obvious.',
       list: ['User flows, wireframes and prototypes', 'High-fidelity UI and design systems', 'Developer-ready handoff and QA'],
@@ -114,7 +114,7 @@
       select: 'UI & UX Design'
     },
     app: {
-      pillar: 'Build',
+      pillar: 'Digital Systems',
       title: 'Android & iOS App Development',
       tagline: 'Apps people keep.',
       list: ['iOS and Android product strategy', 'Native-quality UX and build', 'Testing, launch and post-launch iteration'],
@@ -122,7 +122,7 @@
       select: 'Android & iOS App Development'
     },
     software: {
-      pillar: 'Build',
+      pillar: 'Digital Systems',
       title: 'Custom Software Development',
       tagline: 'Software shaped around your business.',
       list: ['Discovery and systems mapping', 'Custom web apps, portals and dashboards', 'Integrations, automation and ongoing support'],
@@ -130,7 +130,7 @@
       select: 'Custom Software Development'
     },
     ai: {
-      pillar: 'Build',
+      pillar: 'Digital Systems',
       title: 'AI & Automation',
       tagline: 'Put the busywork on autopilot.',
       list: ['Workflow and opportunity audit', 'AI assistants, automations and integrations', 'Guardrails, training and handover'],
@@ -138,7 +138,7 @@
       select: 'AI & Automation'
     },
     ads: {
-      pillar: 'Grow',
+      pillar: 'Social & Growth',
       title: 'Meta Ads & Google Ads',
       tagline: 'Campaigns built around profit, not clicks.',
       list: ['Meta and Google Ads strategy and structure', 'Creative testing and full-funnel optimisation', 'Weekly reporting on CAC, ROAS and pipeline'],
@@ -146,7 +146,7 @@
       select: 'Meta Ads & Google Ads'
     },
     cro: {
-      pillar: 'Grow',
+      pillar: 'Social & Growth',
       title: 'Landing Page CRO Focused',
       tagline: 'Turn more visitors into customers.',
       list: ['Conversion audit and visitor research', 'Landing page design, copy and build', 'A/B testing and a cycle of improvement'],
@@ -154,7 +154,7 @@
       select: 'Landing Page CRO'
     },
     copy: {
-      pillar: 'Grow',
+      pillar: 'Content Studio',
       title: 'Copywriting',
       tagline: 'Words that make the right buyer move.',
       list: ['Positioning and message hierarchy', 'Website, ad, email and sales copy', 'Calls to action that earn the click'],
@@ -162,7 +162,7 @@
       select: 'Copywriting'
     },
     content: {
-      pillar: 'Grow',
+      pillar: 'Content Studio',
       title: 'Content Writing',
       tagline: 'Content that earns trust before the sale.',
       list: ['Editorial strategy and content calendar', 'Search-aware articles, guides and emails', 'Repurposing for every channel you use'],
@@ -170,7 +170,7 @@
       select: 'Content Writing'
     },
     video: {
-      pillar: 'Scale',
+      pillar: 'Content Studio',
       title: 'Video Editing',
       tagline: 'Edits people actually finish.',
       list: ['Short-form edits for Reels, Shorts and TikTok', 'Long-form and YouTube editing', 'Motion graphics, captions and sound design'],
@@ -178,7 +178,7 @@
       select: 'Video Editing'
     },
     social: {
-      pillar: 'Scale',
+      pillar: 'Social & Growth',
       title: 'Social Media Management',
       tagline: 'A feed that looks alive — and stays that way.',
       list: ['Strategy, calendar and community management', 'Design, copy, publishing and scheduling', 'Monthly reporting and continuous iteration'],
