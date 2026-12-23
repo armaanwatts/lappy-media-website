@@ -7,6 +7,8 @@
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SUPABASE_URL = 'https://niyblpbiexmfaabwambi.supabase.co';
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Fa9kyk2SHik47KJwbguA2w_o8ZgJcqO';
 
   /* ---------- Current year ---------- */
   const yearEl = $('#year');
@@ -354,7 +356,7 @@
       });
     });
 
-    contactForm.addEventListener('submit', (event) => {
+    contactForm.addEventListener('submit', async (event) => {
       event.preventDefault();
       const results = Object.keys(fields).map((key) => validateField(key));
       const firstInvalid = Object.keys(fields).find((key) => fields[key] && fields[key].getAttribute('aria-invalid') === 'true');
@@ -375,28 +377,48 @@
       const budget = $('#budget').value || 'Not specified';
       const message = fields.message.value.trim();
 
-      const subject = `Project enquiry — ${service} — ${name}`;
-      const body = [
-        'Hi Lappy Media team,',
-        '',
-        message,
-        '',
-        '—',
-        `Name: ${name}`,
-        `Email: ${email}`,
-        `Company / brand: ${company || 'Not specified'}`,
-        `Service needed: ${service}`,
-        `Monthly budget: ${budget}`,
-        '',
-        'Sent from the Lappy Media website'
-      ].join('\n');
-
-      const mailto = `mailto:contact@lappymedia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       if (formStatus) {
         formStatus.className = 'form-status is-visible';
-        formStatus.textContent = 'Your email app should now open with the brief ready to send. If it doesn’t, write to contact@lappymedia.com and we’ll take it from there.';
+        formStatus.textContent = 'Saving your project brief…';
       }
-      window.location.href = mailto;
+      const submitButton = $('button[type="submit"]', contactForm);
+      if (submitButton) submitButton.disabled = true;
+
+      try {
+        const response = await fetch(`${SUPABASE_URL}/rest/v1/enquiries`, {
+          method: 'POST',
+          headers: {
+            apikey: SUPABASE_PUBLISHABLE_KEY,
+            Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+            'Content-Type': 'application/json',
+            Prefer: 'return=minimal'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            company: company || null,
+            service,
+            budget,
+            message,
+            source: 'lappymedia.com'
+          })
+        });
+
+        if (!response.ok) throw new Error(`Supabase returned ${response.status}`);
+        contactForm.reset();
+        if (formStatus) {
+          formStatus.className = 'form-status is-visible';
+          formStatus.textContent = 'Thanks — your brief has been received. We’ll get back to you within one business day.';
+        }
+      } catch (error) {
+        console.error('Unable to save enquiry:', error);
+        if (formStatus) {
+          formStatus.className = 'form-status is-visible is-error';
+          formStatus.textContent = 'We couldn’t save your brief right now. Please email contact@lappymedia.com directly.';
+        }
+      } finally {
+        if (submitButton) submitButton.disabled = false;
+      }
     });
   }
 })();
