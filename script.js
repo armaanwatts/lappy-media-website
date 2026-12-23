@@ -391,10 +391,10 @@
         'Sent from the Lappy Media website'
       ].join('\n');
 
-      const mailto = `mailto:hello@lappymedia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mailto = `mailto:contact@lappymedia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       if (formStatus) {
         formStatus.className = 'form-status is-visible';
-        formStatus.textContent = 'Your email app should now open with the brief ready to send. If it doesn’t, write to hello@lappymedia.com and we’ll take it from there.';
+        formStatus.textContent = 'Your email app should now open with the brief ready to send. If it doesn’t, write to contact@lappymedia.com and we’ll take it from there.';
       }
       window.location.href = mailto;
     });
