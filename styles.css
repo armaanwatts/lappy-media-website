@@ -912,6 +912,22 @@ em { font-style: normal; }
 /* ---------- Services ---------- */
 
 .services { background: #fff; }
+.service-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0 0 34px; }
+.service-pillar { position: relative; min-height: 300px; padding: 26px; border: 1px solid var(--line); border-radius: 24px; overflow: hidden; }
+.service-pillar::after { content: ''; position: absolute; right: -55px; bottom: -70px; width: 190px; height: 190px; border-radius: 50%; background: rgba(255,255,255,.4); pointer-events: none; }
+.service-pillar-number { color: var(--muted); font-family: var(--font-display); font-size: .75rem; letter-spacing: .12em; }
+.service-pillar h3 { position: relative; z-index: 1; margin: 42px 0 8px; font-family: var(--font-display); font-size: clamp(1.55rem, 2.3vw, 2.1rem); letter-spacing: -.05em; }
+.service-pillar p { position: relative; z-index: 1; margin: 0 0 20px; color: var(--muted); font-size: .9rem; }
+.service-pillar ul { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; margin: 0; padding: 0; list-style: none; color: var(--ink); font-size: .77rem; font-weight: 600; }
+.service-pillar li::before { content: '↗'; margin-right: 6px; color: var(--blue); }
+.service-pillar-content { background: #f8fbff; }
+.service-pillar-content::after { background: rgba(190, 222, 255, .5); }
+.service-pillar-growth { background: #f4fbe2; }
+.service-pillar-growth::after { background: rgba(216, 255, 62, .35); }
+.service-pillar-digital { background: #07111f; color: #fff; border-color: #07111f; }
+.service-pillar-digital p, .service-pillar-digital .service-pillar-number { color: #afbdcf; }
+.service-pillar-digital ul { color: #fff; }
+.service-pillar-digital li::before { color: var(--lime); }
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -1746,6 +1762,7 @@ em { font-style: normal; }
   .section-head.split { grid-template-columns: 1fr; gap: 26px; align-items: start; }
   .section-head-copy { max-width: 640px; }
 
+  .service-pillars { grid-template-columns: 1fr; }
   .services-grid { gap: 16px; }
   .service-card,
   .service-feature { grid-column: span 6; }
