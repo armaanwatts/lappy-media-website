@@ -1404,12 +1404,13 @@ em { font-style: normal; }
   overflow: visible;
 }
 .approach .orbit-core {
-  position: absolute;
+  position: absolute !important;
   z-index: 4;
-  left: 50%;
-  top: 50%;
+  left: 50% !important;
+  top: 50% !important;
   width: min(220px, 39%);
-  transform: translate(-50%, -50%);
+  margin: 0 !important;
+  transform: translate(-50%, -50%) !important;
 }
 .approach .sat-build { top: 22%; left: 2%; }
 .approach .sat-grow { top: 43%; right: -5%; }
