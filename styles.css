@@ -1399,9 +1399,28 @@ em { font-style: normal; }
    made the centre card drift away from the orbit on wider screens. */
 .approach-visual { min-width: 0; overflow: visible; }
 .approach .orbit-stage {
-  width: min(100%, 600px);
+  position: relative !important;
+  display: block !important;
+  width: min(100%, 560px);
+  aspect-ratio: 1 / 1;
   margin: 0 auto;
   overflow: visible;
+}
+.approach .orbit-ring {
+  inset: auto !important;
+  left: 50% !important;
+  top: 50% !important;
+  width: 100% !important;
+  height: 100% !important;
+  transform: translate(-50%, -50%) !important;
+}
+.approach .orbit-ring-2 {
+  width: 68% !important;
+  height: 68% !important;
+}
+.approach .orbit-ring-3 {
+  width: 42% !important;
+  height: 42% !important;
 }
 .approach .orbit-core {
   position: absolute !important;
