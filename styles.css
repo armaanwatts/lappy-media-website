@@ -1398,13 +1398,22 @@ em { font-style: normal; }
    grid item while the rings and satellites were absolutely positioned, which
    made the centre card drift away from the orbit on wider screens. */
 .approach-visual { min-width: 0; overflow: visible; }
+/* Orbit visual: one centered Growth OS core with three orbiting jobs. */
+.approach-visual { min-width: 0; overflow: visible; }
 .approach .orbit-stage {
   position: relative !important;
   display: block !important;
-  width: min(100%, 560px);
+  width: min(100%, 620px);
   aspect-ratio: 1 / 1;
   margin: 0 auto;
   overflow: visible;
+}
+.approach .orbit-glow {
+  left: 50%;
+  top: 50%;
+  width: 72%;
+  height: 72%;
+  transform: translate(-50%, -50%);
 }
 .approach .orbit-ring {
   inset: auto !important;
@@ -1427,13 +1436,21 @@ em { font-style: normal; }
   z-index: 4;
   left: 50% !important;
   top: 50% !important;
-  width: min(220px, 39%);
+  width: min(300px, 49%);
+  aspect-ratio: 1 / 1;
   margin: 0 !important;
+  border-radius: 36px;
   transform: translate(-50%, -50%) !important;
 }
-.approach .sat-build { top: 22%; left: 2%; }
-.approach .sat-grow { top: 43%; right: -5%; }
-.approach .sat-scale { bottom: 8%; left: 8%; }
+.approach .orbit-core img { width: 76%; }
+.approach .satellite { z-index: 5; }
+.approach .sat-build { top: 17%; left: 0; transform: rotate(-4deg); }
+.approach .sat-grow { top: 40%; right: -2%; transform: rotate(3deg); }
+.approach .sat-scale { bottom: 9%; left: 9%; transform: rotate(-2deg); }
+.approach .orbit-label-a { top: 12%; left: 10%; }
+.approach .orbit-label-b { top: 15%; right: 8%; }
+.approach .orbit-label-c { bottom: 18%; right: 10%; }
+.approach .orbit-label-d { bottom: 20%; left: 3%; }
 
 /* ---------- Process ---------- */
 
