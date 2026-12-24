@@ -1394,6 +1394,27 @@ em { font-style: normal; }
 .orbit-stage[data-active="grow"] .sat-grow .sat-icon,
 .orbit-stage[data-active="scale"] .sat-scale .sat-icon { background: var(--lime); color: var(--ink); }
 
+/* Keep the approach visual on one coordinate system. The core used to be a
+   grid item while the rings and satellites were absolutely positioned, which
+   made the centre card drift away from the orbit on wider screens. */
+.approach-visual { min-width: 0; overflow: visible; }
+.approach .orbit-stage {
+  width: min(100%, 600px);
+  margin: 0 auto;
+  overflow: visible;
+}
+.approach .orbit-core {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 50%;
+  width: min(220px, 39%);
+  transform: translate(-50%, -50%);
+}
+.approach .sat-build { top: 22%; left: 2%; }
+.approach .sat-grow { top: 43%; right: -5%; }
+.approach .sat-scale { bottom: 8%; left: 8%; }
+
 /* ---------- Process ---------- */
 
 .process { background: var(--cloud); }
